@@ -1,2 +1,2 @@
 # devops-practice
-Project status: initial
+Project status: login feature ready
