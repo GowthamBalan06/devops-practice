@@ -1,2 +1,2 @@
 # devops-practice
-Project status: initial
+Project status: testing in progress
