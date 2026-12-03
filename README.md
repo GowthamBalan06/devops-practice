@@ -1,2 +1,2 @@
 # devops-practice
-Project status: testing in progress
+Project status: login feature ready, testing in progress
